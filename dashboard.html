@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Smart Pantry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+    <div class="logo">🥗 Smart Pantry</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="dashboard.html">Dashboard</a></li>
+        <li><a href="add-item.html">Add Item</a></li>
+        <li><a href="inventory.html">Inventory</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="notification.html">Notifications</a></li>
+    </ul>
+</nav>
+
+    <!-- Dashboard Header -->
+    <section class="dashboard-header">
+
+        <h1>Pantry Dashboard</h1>
+
+        <p>
+            Monitor your food inventory and track expiry status in real time.
+        </p>
+
+    </section>
+
+    <!-- Dashboard Cards -->
+    <section class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h2 id="totalItems">0</h2>
+            <p>Total Items</p>
+        </div>
+
+        <div class="dashboard-card yellow">
+            <h2 id="expiringSoon">0</h2>
+            <p>Expiring Soon</p>
+        </div>
+
+        <div class="dashboard-card red">
+            <h2 id="expiredItems">0</h2>
+            <p>Expired Items</p>
+        </div>
+
+        <div class="dashboard-card green">
+            <h2 id="safeItems">0</h2>
+            <p>Safe Items</p>
+        </div>
+
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+
+        <h2>Quick Actions</h2>
+
+        <div class="action-buttons">
+
+            <a href="add-item.html" class="btn-primary">
+                ➕ Add New Food Item
+            </a>
+
+            <a href="inventory.html" class="btn-secondary">
+                📦 View Inventory
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Recent Alerts -->
+    <section class="alerts">
+
+        <h2>Food Alerts</h2>
+
+        <div class="alert-box" id="foodAlert">
+            Checking food status...
+        </div>
+
+    </section>
+
+    <script src="js/app.js"></script>
+
+    <script src="js/navbar.js"></script>
+
+</body>
+</html>

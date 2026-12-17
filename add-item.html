@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Item | Smart Pantry</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">🥗 Smart Pantry</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a class="active" href="add-item.html">Add Item</a></li>
+        <li><a href="inventory.html">Inventory</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="notification.html">Notifications</a></li>
+    </ul>
+</nav>
+
+    <section class="form-section">
+
+        <h1>Add Food Item</h1>
+
+        <form id="foodForm">
+
+            <input
+                type="text"
+                id="foodName"
+                placeholder="Food Name"
+                required
+            >
+
+            <select id="category" required>
+
+                <option value="">Select Category</option>
+
+                <option>Dairy</option>
+<option>Vegetables</option>
+<option>Fruits</option>
+<option>Bakery</option>
+<option>Grains</option>
+<option>Beverages</option>
+<option>Packaged Foods</option>
+<option>Frozen Foods</option>
+<option>Snacks</option>
+<option>Other</option>
+            </select>
+
+            <input
+    type="text"
+    id="quantity"
+    placeholder="Example: 1 litre, 500g, 2 packets"
+    required
+>
+
+            <label for="purchaseDate">Purchase Date</label>
+
+<input
+    type="date"
+    id="purchaseDate"
+    min="2000-01-01"
+    max="2100-12-31"
+    required
+>
+
+            <label for="expiryDate">Expiry Date</label>
+
+<input
+    type="date"
+    id="expiryDate"
+    min="2000-01-01"
+    max="2100-12-31"
+    required
+>
+
+            <button type="submit" class="btn-primary">
+                Add Item
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="js/add-item.js"></script>
+
+    <script src="js/navbar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Recipes | Smart Pantry</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">🥗 Smart Pantry</div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="add-item.html">Add Item</a></li>
+
+            <li><a href="inventory.html">Inventory</a></li>
+
+            <li><a href="analytics.html">Analytics</a></li>
+
+            <li>
+                <a class="active" href="recipes.html">
+                    Recipes
+                </a>
+            </li>
+
+            <li>
+                <a href="notification.html">
+                    Notifications
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <main class="recipe-v3">
+
+        <!-- Header -->
+
+        <header class="recipe-v3-header">
+
+            <span class="recipe-eyebrow">
+                SMART FOOD RECOMMENDATIONS
+            </span>
+
+            <h1>🍳 What Can You Cook Today?</h1>
+
+            <p>
+                Discover meals using your pantry ingredients,
+                prioritize foods nearing expiry, and reduce waste.
+            </p>
+
+        </header>
+
+        <!-- Statistics -->
+
+        <section class="recipe-v3-stats">
+
+            <div class="recipe-v3-stat">
+
+                <h2 id="availableCount">0</h2>
+
+                <p>Available Ingredients</p>
+
+            </div>
+
+            <div class="recipe-v3-stat">
+
+                <h2 id="readyCount">0</h2>
+
+                <p>Ready to Make</p>
+
+            </div>
+
+            <div class="recipe-v3-stat">
+
+                <h2 id="expiringCount">0</h2>
+
+                <p>Expiring Soon</p>
+
+            </div>
+
+        </section>
+
+        <!-- Priority Ingredients -->
+
+        <section class="recipe-v3-priority">
+
+            <h2>⏰ Use These Ingredients First</h2>
+
+            <p>
+                Food items approaching their recorded expiry dates.
+            </p>
+
+            <div id="priorityList"></div>
+
+        </section>
+
+        <!-- Ready Recipes -->
+
+        <section class="recipe-v3-section">
+
+            <div class="recipe-v3-section-heading">
+
+                <h2>✅ Ready to Make</h2>
+
+                <p>
+                    These suggestions use ingredients already
+                    available in your pantry.
+                </p>
+
+            </div>
+
+            <div id="readyRecipes" class="recipe-v3-grid"></div>
+
+        </section>
+
+        <!-- Almost Ready Recipes -->
+
+        <section class="recipe-v3-section">
+
+            <div class="recipe-v3-section-heading">
+
+                <h2>🛒 Almost Ready</h2>
+
+                <p>
+                    You're missing just one main ingredient
+                    for these recipes.
+                </p>
+
+            </div>
+
+            <div id="almostRecipes" class="recipe-v3-grid"></div>
+
+        </section>
+
+        <p class="recipe-v3-safety">
+            ⚠️ Always check storage conditions, freshness and food
+            safety before preparing anything. An expiry date alone
+            cannot guarantee that food is safe to consume.
+            Basic seasonings and cooking oil may be needed for some recipes.
+        </p>
+
+    </main>
+
+    <script src="js/recipes.js"></script>
+    <script src="js/navbar.js"></script>
+
+</body>
+</html>

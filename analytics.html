@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics | Smart Pantry</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🥗 Smart Pantry</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="add-item.html">Add Item</a></li>
+            <li><a href="inventory.html">Inventory</a></li>
+            <li><a class="active" href="analytics.html">Analytics</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="notification.html">Notifications</a></li>
+        </ul>
+    </nav>
+
+    <section class="analytics-section">
+
+        <h1>Food Analytics Dashboard 📊</h1>
+        <div class="clear-data-container">
+
+    <button id="clearDataBtn">
+
+        🗑 Clear All Data
+
+    </button>
+
+</div>
+
+
+        <div class="analytics-cards">
+
+            <div class="analytics-card">
+                <h2 id="totalItemsCard">0</h2>
+                <p>Total Items</p>
+            </div>
+
+            <div class="analytics-card">
+                <h2 id="expiredItemsCard">0</h2>
+                <p>Expired Items</p>
+            </div>
+
+            <div class="analytics-card">
+    <h2 id="wasteScore">0%</h2>
+    <p>Pantry Health Score</p>
+
+    <span id="healthStatus">
+        Calculating...
+    </span>
+</div>
+
+            <div class="analytics-card">
+                <h2 id="categoriesCount">0</h2>
+                <p>Categories</p>
+            </div>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="categoryChart"></canvas>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="statusChart"></canvas>
+        </div>
+
+    </section>
+
+    <script src="js/analytics.js"></script>
+
+    <script src="js/navbar.js"></script>
+
+</body>
+</html>
